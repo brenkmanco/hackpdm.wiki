@@ -75,6 +75,10 @@ For the SLDDRW file type:
 
 I don't think 5% storage improvement is worth the extra time spent calculating a delta.  Maybe we should not delta certain file types (e.g. no deltas for SLDASM).
 
-Downloading all deltas to build the latest version is unworkable.  We will need to do something like one of the following things:
+The deltas are bigger than I expected.  Downloading all deltas to build the latest version is unworkable.  We would need to do something like one of the following things:
  - Do some server side processing to build and deliver a delta for the client's specific version span
- - Maybe change the way we store files so that we only need to download one delta
+ - Make the server store the latest version of the file, and keep deltas to build older versions
+   - Would we have to calculate a delta, the upload both the current version and the delta?
+   - This would be more bandwidth intensive, but wouldn't require any coding on the server side
+ - Look at how apache's dav_svn module works, and maybe adapt it?
+   - This would probably make it more difficult to put the server on a Synology NAS box
