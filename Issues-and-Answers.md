@@ -13,7 +13,7 @@ A: As little as possible.  Most data, living on the server, should be viewed on 
 Q: In what order should we perform our search?
 For example, when we select AddNew on a directory (from the tree).
 
-A: First, we need to find all of the files in this directory, and it's sub-directories.  Next, we will need to find dependents of all of these files.  Some of the dependent files will have already been added to the list.  Other dependent files may not be in the selected directory path, and therefore will need to added to the list.  Once we have all the files, we can get a list of other directories that will need to be created.
+A: First, we need to find all of the files in this directory, and it's sub-directories.  Next, we will need to find dependents of all of these files.  Some of the dependent files will have already been added to the list.  Other dependent files may not be in the selected directory path, and therefore will need to be added to the list.  Once we have all the files, we need to run through again, and check for remote versions.  As we go, we append to a list of directories that may need to be created.
 
 ---
 
