@@ -13,7 +13,7 @@ A: As little as possible.  Most data, living on the server, should be viewed on 
 Q: In what order should we perform our search?
 For example, when we select AddNew on a directory (from the tree).
 
-A: First, we need to find all of the files in this directory, and it's sub-directories.  Next, we will need to find dependents of all of these files.  Some of the dependent files will have already been added to the list.  Other dependent files may not be in the selected directory path, and therefore will need to added to the list.  Once we have all the files, we can get a list of directories that will need to be created.
+A: First, we need to find all of the files in this directory, and it's sub-directories.  Next, we will need to find dependents of all of these files.  Some of the dependent files will have already been added to the list.  Other dependent files may not be in the selected directory path, and therefore will need to added to the list.  Once we have all the files, we can get a list of other directories that will need to be created.
 
 ---
 
@@ -21,3 +21,16 @@ Q: What to do with files outside the work area (PWA)?
 
 A: Let the user either ignore them, or cancel the operation.
 
+---
+
+Q: Recurse by default?
+
+A: Yes. But, we may allow the user to choose, later in the development.
+
+---
+
+Q: How to identify SolidWorks dependencies that are actually virtual files (embedded)?
+
+A:
+
+---
