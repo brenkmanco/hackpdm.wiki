@@ -19,7 +19,9 @@ A: First, we need to find all of the files in this directory, and it's sub-direc
 
 Q: What to do with files outside the work area (PWA)?
 
-A: Let the user either ignore them, or cancel the operation.
+A1: Let the user either ignore them, or cancel the operation.
+
+A2: For simplicity, we will report them, but ignore them.
 
 ---
 
