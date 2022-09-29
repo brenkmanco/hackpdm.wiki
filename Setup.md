@@ -33,7 +33,7 @@ You will need to enable network access to the PostgreSQL database (assuming you 
 
 You will need to populate a database with the required tables and initial data.  There is a setup SQL script here:
 
-https://github.com/brenkmanco/hackpdm/blob/f0e24b44788b5fa457d18b456ce184cc9cfa990f/HackPDM_CSharp/support/db_setup.sql
+https://github.com/brenkmanco/hackpdm/blob/master/HackPDM_CSharp/support/db_setup.sql
 
 Assuming your user has access to the database, and that the database is named "hackpdm", you can execute the script on the PostgreSQL server like this:
 
