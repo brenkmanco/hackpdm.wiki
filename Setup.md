@@ -85,3 +85,7 @@ You can find the config file here:
 
 - **Username:** The login_name in the hp_user table for the user you want to log in as (e.g. admin)
 - **Password:** The passwd in the hp_user table for the user you want to log in as (e.g. admin)
+
+## Config File
+
+You can copy an existing config file, rather than filling in the Profile Manager.  But, first you need use the Profile Manager to create an empty config file.  This can be done by leaving all fields blank, and clicking Commit.  When the error box appears, click Cancel.  Then copy the config file you want over the top of the empty one.
