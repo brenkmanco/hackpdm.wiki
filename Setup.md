@@ -2,7 +2,7 @@
 
 The point of HackPDM is to support a Linux server.  It should work fine with a Windows server, but that's much harder!
 
-We have taken very few security measures, because it is assumed that this will be installed and access only within a secure intranet (behind a firewall).
+We have taken very few security measures, because it is assumed that this will be installed and accessed only within a secure intranet (behind a firewall).
 
 We trust that our users are at least ethical, if not smart.
 
@@ -17,7 +17,7 @@ We trust that our users are at least ethical, if not smart.
 
 Create a directory for storing the files locally.  Putting the PWA directory on a separate SSD drive is recommended, especially for large projects, with many files, and big assemblies.  You should also have Windows index the PWA directory.
 
-HackPDM is designed to reduce local storage requirements.  My local PWA contains 39000 files, in 2600 folders, making 35 GB of data.  However, the WebDav repository contains 200000 files, making 264 GB.
+HackPDM is designed to reduce local storage requirements.  My local PWA contains 39000 files, in 2600 folders, making 35 GB of data.  However, my WebDav repository contains 200000 files, making 264 GB.
 
 # PostgreSQL Server
 
@@ -63,24 +63,25 @@ You can find the config file here:
 
 ### PostgreSQL
 
-- DbURL: URL or IP address for the PostgreSQL host
-- DbPort: PostgreSQL listens on port 5432 by default
-- DbUser: whatever user name you set up for PostgreSQL
-- DbPass: whatever password you set up for the PostgreSQL user
-- DbName: The name of the database you created in the PostgreSQL server
+- **DbURL:** URL or IP address for the PostgreSQL host
+- **DbPort:** PostgreSQL listens on port 5432 by default
+- **DbUser:** whatever user name you set up for PostgreSQL
+- **DbPass:** whatever password you set up for the PostgreSQL user
+- **DbName:** The name of the database you created in the PostgreSQL server
 
 ### WebDav
 
-- DavURL: URL or IP address for the WebDav server
-- DavPort: Probably port 80, since we don't support SSL
-- DavUser: Probably not needed, since we aren't doing Basic Auth, or anything like that
-- DavUser: Probably not needed
+- **DavURL:** URL or IP address for the WebDav server
+- **DavPort:** Probably port 80, since we don't support SSL
+- **DavUser:** Probably not needed, since we aren't doing Basic Auth, or anything like that
+- **DavPass:** Probably not needed
+- **DavPath:** Any path beyond the URL to reach the WebDav server (could be simply "/", depending on your setup)
 
 ### PWA
 
-- WorkPath: full path to your PWA directory (e.g. C:\pwa)
+- **WorkPath:** full path to your PWA directory (e.g. C:\pwa)
 
 ### User
 
-- Username: The login_name in the hp_user table for the user you want to log in as (e.g. admin)
-- Password: The passwd in the hp_user table for the user you want to log in as (e.g. admin)
+- **Username:** The login_name in the hp_user table for the user you want to log in as (e.g. admin)
+- **Password:** The passwd in the hp_user table for the user you want to log in as (e.g. admin)
